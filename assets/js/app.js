@@ -1,5 +1,12 @@
 // Counter App Code
 if ($(".counter").length) {
+  $(".counter").each(function() {
+    var $this = $(this);
+    var target = $this.attr("data-target");
+    if (target) {
+      $this.text(target);
+    }
+  });
   $(".counter").counterUp({
     delay: 10,
     time: 3000,
